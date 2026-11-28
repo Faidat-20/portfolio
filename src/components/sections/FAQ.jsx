@@ -106,10 +106,15 @@ export default function FAQ() {
             <p className="text-sm font-semibold">
               Have something else in mind?
             </p>
-            <p className="mt-2 text-sm leading-7 text-[#4A4E69]">
-              Message me on the platform where you found my
-              portfolio. We can discuss what you need.
-            </p>
+              <p className="mt-2 text-sm leading-7 text-[#4A4E69]">
+                <a
+                  href="mailto:faidategberinde@gmail.com"
+                  className="font-semibold text-[#22223B] underline underline-offset-4"
+                >
+                  Send me an email
+                </a>
+                {' '}and tell me what you have in mind.
+              </p>
           </div>
         </div>
 

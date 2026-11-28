@@ -2,7 +2,7 @@ export const FAQ_ITEMS = [
   {
     question: 'How do I get started?',
     answer:
-      'Message me on the platform where you found my portfolio. Share a brief description of your project, your preferred timeline and any technical requirements. We can then discuss the scope and next steps.',
+      'Email me at faidategberinde@gmail.com with a brief description of your project, your preferred timeline and any technical requirements. We can then discuss the scope and next steps.',
   },
   {
     question: 'Do you build full-stack applications?',
