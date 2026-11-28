@@ -1,6 +1,6 @@
 import { useLayoutEffect, useRef } from 'react'
 import { ArrowUpRight, Download, Mail } from 'lucide-react'
-import { SiGithub } from 'react-icons/si'
+import SocialLinks from '../layout/SocialLinks'
 import { gsap } from '@utils/gsap'
 
 export default function CTA() {
@@ -77,17 +77,8 @@ export default function CTA() {
             />
           </a>
 
-          <div className="mt-4 flex flex-wrap gap-x-6 gap-y-2">
-            <a
-              href="https://github.com/Faidat-20"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex min-h-11 items-center gap-2 text-xs font-semibold underline-offset-4 hover:underline"
-            >
-              <SiGithub size={16} aria-hidden="true" />
-              GitHub
-              <ArrowUpRight size={14} aria-hidden="true" />
-            </a>
+          <div className="mt-4 flex flex-wrap items-center justify-between gap-4">
+            <SocialLinks />
 
             <a
               href="/faidat_egberinde_cv.pdf"

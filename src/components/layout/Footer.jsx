@@ -1,5 +1,5 @@
 import { ArrowUp } from 'lucide-react'
-
+import SocialLinks from './SocialLinks'
 const LINKS = [
   { label: 'Projects', href: '#work' },
   { label: 'About', href: '#about' },
@@ -39,13 +39,17 @@ export default function Footer() {
             </p>
           </div>
 
-          <a
-            href="#hero"
-            className="inline-flex min-h-11 items-center gap-2 self-start text-xs font-semibold underline-offset-4 hover:underline md:self-auto"
-          >
-            Back to top
-            <ArrowUp size={15} aria-hidden="true" />
-          </a>
+          <div className="flex flex-wrap items-center gap-4">
+            <SocialLinks />
+
+            <a
+              href="#hero"
+              className="inline-flex min-h-11 items-center gap-2 text-xs font-semibold underline-offset-4 hover:underline"
+            >
+              Back to top
+              <ArrowUp size={15} aria-hidden="true" />
+            </a>
+          </div>
         </div>
 
         <div className="mt-6 flex flex-col gap-4 border-t border-[#C9ADA7]/60 pt-5 sm:flex-row sm:items-center sm:justify-between">
