@@ -1,13 +1,29 @@
-# Faidat Egberinde — Full-Stack Developer Portfolio
-
-A clean, responsive portfolio website showcasing my skills, projects, and experience as a Full-Stack Developer.
+# Faidat Egberinde — Developer Portfolio
 
 ## 🔗 Live Site
 [View Portfolio](https://faidat-portfolio.vercel.app/)
 
-## 🛠 Built With
-- HTML5, CSS3, JavaScript
-- Deployed on Vercel
+My public portfolio, featuring selected projects, development services,
+technical skills and direct contact details.
 
-## 📬 email
-faidategberinde@gmail.com
+## Built with
+
+- React and Vite
+- Tailwind CSS
+- GSAP
+- Lucide React and React Icons
+
+## Local development
+
+npm install
+npm run dev
+
+## Checks
+
+npm run lint
+npm run build
+
+## Contact
+
+Email: faidategberinde@gmail.com
+GitHub: https://github.com/Faidat-20

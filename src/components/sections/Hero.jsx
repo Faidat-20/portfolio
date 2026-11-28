@@ -1,12 +1,10 @@
 import { useLayoutEffect, useRef } from 'react'
 import { ArrowRight } from 'lucide-react'
 import { gsap } from '@utils/gsap'
-import { getPlatformLinks } from '../../utils/platform'
 import HeroShowcase from './HeroShowcase'
 
 export default function Hero() {
   const sectionRef = useRef(null)
-  const platform = getPlatformLinks()
 
   useLayoutEffect(() => {
     const media = gsap.matchMedia()
@@ -27,10 +25,6 @@ export default function Hero() {
 
     return () => media.revert()
   }, [])
-
-  const externalProps = platform.external
-    ? { target: '_blank', rel: 'noopener noreferrer' }
-    : {}
 
   return (
     <section
@@ -91,13 +85,12 @@ export default function Hero() {
               />
             </a>
 
-            <a
-              href={platform.external ? platform.href : '#cta'}
-              {...externalProps}
-              className="inline-flex min-h-12 items-center justify-center rounded-md border border-[#22223B] px-6 text-sm font-semibold transition-colors hover:bg-[#C9ADA7]/35"
-            >
-              {platform.external ? platform.navLabel : 'Let’s work together'}
-            </a>
+          <a
+            href="#cta"
+            className="inline-flex min-h-12 items-center justify-center rounded-md border border-[#22223B] px-6 text-sm font-semibold transition-colors hover:bg-[#C9ADA7]/35"
+          >
+            Let’s work together
+          </a>
           </div>
         </div>
 

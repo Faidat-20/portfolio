@@ -15,8 +15,6 @@ export const SECTION_IDS = {
   CTA:      'cta',
 }
 
-export const UPWORK_URL = 'https://www.upwork.com/freelancers/~01e4f8c78897674cc0?viewMode=1'
-
 export const GSAP_DEFAULTS = {
   duration: 0.8,
   ease:     'power2.out',
