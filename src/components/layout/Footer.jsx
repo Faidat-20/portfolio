@@ -5,6 +5,7 @@ const LINKS = [
   { label: 'About', href: '#about' },
   { label: 'Services', href: '#services' },
   { label: 'FAQ', href: '#faq' },
+  { label: 'Contact', href: '#cta' },
 ]
 
 export default function Footer() {

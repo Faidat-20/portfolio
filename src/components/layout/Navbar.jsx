@@ -5,7 +5,7 @@ const LINKS = [
   { label: 'About', href: '#about' },
   { label: 'Projects', href: '#work' },
   { label: 'Skills', href: '#skills' },
-  { label: 'Work together', href: '#cta' },
+  { label: 'Contact', href: '#cta' },
 ]
 
 export default function Navbar() {
